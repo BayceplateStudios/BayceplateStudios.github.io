@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayceplate Studios LLC</title><meta name="description" content="Explore Grow an Island and BP Racing from Bayceplate Studios LLC and join our Roblox community.">
+<link rel="icon" href="bs.svg"><link rel="preload" href="mont.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Mont;src:url(mont.ttf);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#101113;color:#fafafa;font:500 1rem/1.5 Mont,Arial,sans-serif}
+.wrap{width:min(1080px,88%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,.play:hover h3{color:#64afff}
+:focus-visible{outline:2px solid #64afff;outline-offset:5px}
+nav,.links,.hero .wrap,footer,.socials,.socials a,.join{display:flex;align-items:center}
+nav,.hero .wrap,footer{justify-content:space-between}
+nav{padding:22px 0;border-bottom:1px solid #303135}
+nav img{display:block;width:48px}
+.links,.socials{gap:clamp(16px,3vw,34px);font-size:.91rem;color:#d2d4d8}
+h1,h2,h3,p{margin:0}
+.hero .wrap{padding:clamp(44px,6vw,82px) 0;gap:20px;flex-wrap:wrap}
+h1{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.054em;line-height:1.1;font-weight:700}
+small{vertical-align:top;display:inline-block;margin:.52em 0 0 .5em;font-size:max(.24em,12px);letter-spacing:0;color:#acb1bb;font-weight:600}
+.join{gap:11px;font-size:.91rem;font-weight:600;background:#0968d4;padding:12px 17px;border-radius:6px}
+.join:hover{background:#1676e4;color:white}
+.join i{width:16px;height:16px;border:5.5px solid;transform:rotate(14deg)}
+h2{font-size:1.45rem;letter-spacing:-.035em;margin-bottom:18px;font-weight:650}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+article{position:relative}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.status{position:absolute;top:13px;left:13px;padding:5px 10px;border-radius:4px;background:#101113ed;font-size:.82rem;font-weight:600}
+h3{font-size:1.17rem;font-weight:600;margin-top:12px;letter-spacing:-.02em}
+.play{display:block}
+.play h3{display:flex;justify-content:space-between;align-items:center}
+.play span{font-size:.9rem;letter-spacing:0;color:#6bb5ff;font-weight:500}
+.soon{color:#a9adb5;margin:28px 0 40px}
+#about,footer{border-top:1px solid #303135;padding:34px 0}
+#about h2{margin-bottom:8px}
+#about p{color:#c8cbd1;max-width:70ch;line-height:1.7}
+#about p+p{margin-top:1em}
+footer{font-size:.84rem;color:#a9adb5;gap:20px;flex-wrap:wrap}
+.socials a{gap:7px}
+.socials svg{width:19px;height:19px;fill:currentColor}
+#socials:target a{color:#77baff}
+@media(max-width:740px){
+.wrap{width:90%}
+.grid{grid-template-columns:1fr}
+nav{gap:17px;flex-wrap:wrap}
+.links{gap:15px;font-size:.86rem}
+footer{flex-direction:column-reverse;align-items:flex-start}
+.socials{flex-wrap:wrap}
+}
+@media(max-width:520px){
+nav{align-items:flex-start;flex-direction:column;padding:17px 0}
+nav img{width:40px}
+.links{width:100%;justify-content:space-between;font-size:clamp(.75rem,3.35vw,.87rem);gap:5px;flex-wrap:wrap}
+h1{font-size:7.8vw}
+.hero .wrap{padding:34px 0}
+.socials{font-size:.84rem;gap:16px;display:grid;grid-template-columns:1fr 1fr}
+}
+</style></head>
+<body id="home">
+<header><nav class="wrap"><a href="#home" aria-label="Bayceplate Studios home"><img src="bs.svg" alt=""></a>
+<div class="links"><a class="home" href="#home">Home</a><a class="games" href="#games">Games</a><a class="about" href="#about">About Us</a><a href="https://www.roblox.com/communities/795027502/Bayceplate-Studios#!/about" target="_blank" rel="noopener">Community</a><a class="social-link" href="#socials">Socials</a></div></nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Bayceplate <span>Studios</span><small>LLC</small></h1>
+<a class="join" href="https://www.roblox.com/communities/795027502/Bayceplate-Studios#!/about" target="_blank" rel="noopener"><i aria-hidden="true"></i>Join Roblox Community</a>
+</div></section>
+<section class="wrap" id="games"><h2>Our Games</h2>
+<div class="grid">
+<article><span class="status">In development</span><img src="island.png" alt="Roblox avatar holding a pickaxe on a grassy island"><h3>Grow an Island</h3></article>
+<article><a class="play" href="https://www.roblox.com/games/128494089495113/BP-Racing" target="_blank" rel="noopener" aria-label="Play BP Racing on Roblox"><img src="racing.png" alt="Roblox avatar driving a red car through a neon city"><h3>BP Racing<span>Play on Roblox</span></h3></a></article>
+</div><p class="soon">More coming soon</p></section><section class="wrap" id="about" aria-labelledby="about-title">
+<h2 id="about-title">About Us</h2>
+<p>Bayceplate Studios is a game development studio focused on Roblox. Our games include BP Racing and Grow an Island. You can play BP Racing on Roblox as our team continues to develop other projects.</p>
+<p>Our goal is to make games that are easy to pick up and give players a reason to return. We invite you to join our Roblox community to follow our progress, share feedback on BP Racing, and tell us what you’d like to see in future games.</p>
+</section></main>
+<footer class="wrap"><span>© 2026 Bayceplate Studios LLC</span><div class="socials" id="socials" tabindex="-1">
+<a href="https://www.tiktok.com/@bayceplate.studios" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2h3.5A5.7 5.7 0 0 0 23 7.5V11a9 9 0 0 1-5.5-1.8v6A7.3 7.3 0 1 1 9 8v3.8a3.6 3.6 0 1 0 5 3.4Z"/></svg>TikTok</a>
+<a href="https://www.youtube.com/channel/UCf7vQAT8_6Xl19ZmSgY0WNQ" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 4Q12 3 20 4Q23 4 23.5 7Q24.5 12 23.5 17Q23 20 20 20Q12 21 4 20Q1 20 .5 17Q-.5 12 .5 7Q1 4 4 4M10 8v8l7-4Z"/></svg>YouTube</a>
+<a href="https://www.instagram.com/bayceplatestudios/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/></g><circle cx="18" cy="6" r="1.35"/></svg>Instagram</a>
+<a href="https://discord.gg/KeNRzJgPK3" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 4Q7 3 9 2.8L9.8 4.4Q12 4 14.2 4.4L15 2.8Q17 3 19 4Q23.5 10 23.5 18Q21 20 17 21L15.8 19Q17 18.6 18.2 17.7L17.6 17.2Q12 20 6.4 17.2L5.8 17.7Q7 18.6 8.2 19L7 21Q3 20 .5 18Q.5 10 5 4ZM10 12.5a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0M18 12.5a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0"/></svg>Discord</a></div></footer>
+</body></html>
